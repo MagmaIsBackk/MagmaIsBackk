@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/magma-banner.svg" alt="Magma: Build. Automate. Create." width="100%">
+<img src="assets/magma-banner-clean.svg" alt="Magma: Build. Automate. Create." width="100%">
 
 ### Full-stack developer · Automation & infrastructure · Creative tooling
 
