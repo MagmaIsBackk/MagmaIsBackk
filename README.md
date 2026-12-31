@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/magma-banner.svg" alt="Magma — Build. Automate. Create." width="100%">
+<img src="assets/magma-banner.svg" alt="Magma: Build. Automate. Create." width="100%">
 
 ### Full-stack developer · Automation & infrastructure · Creative tooling
 
@@ -56,9 +56,9 @@ Un timer collaboratif de Followathon pour Twitch, partagé entre plusieurs chaî
 
 ## 🧭 Ma façon de travailler
 
-- **Think** — Comprendre le besoin et définir une architecture claire.
-- **Build** — Créer une première version testable, puis l'améliorer.
-- **Ship** — Documenter, automatiser et garder le code maintenable.
+- **Think :** Comprendre le besoin et définir une architecture claire.
+- **Build :** Créer une première version testable, puis l'améliorer.
+- **Ship :** Documenter, automatiser et garder le code maintenable.
 
 ---
 
