@@ -74,13 +74,19 @@ Ce qui m’intéresse le plus, c’est de voir comment ces progrès changent not
 
 ---
 
-## 🚀 Projet public à découvrir
+## 🚀 Projets publics à découvrir
 
 ### [Twitch Followathon](https://github.com/MagmaIsBackk/TWITCH-Followathon)
 
 Un timer collaboratif de Followathon pour Twitch, partagé entre plusieurs chaînes, avec un overlay pour OBS. Les interactions de la communauté alimentent un compteur commun en direct.
 
 [![Découvrir le projet](https://img.shields.io/badge/VOIR%20LE%20PROJET-9146FF?style=for-the-badge&logo=twitch&logoColor=white)](https://github.com/MagmaIsBackk/TWITCH-Followathon)
+
+### [Driv'n Cook](https://github.com/MagmaIsBackk/ESGI-Drivencook)
+
+Un projet étudiant réalisé à l'ESGI pour gérer un réseau fictif de food trucks en franchise : candidatures, commandes, stocks, camions et administration. React, Express et MariaDB.
+
+[![Découvrir Driv'n Cook](https://img.shields.io/badge/VOIR%20LE%20PROJET-F97316?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MagmaIsBackk/ESGI-Drivencook)
 
 > D'autres projets sont en cours de développement. Les dépôts publics et leur documentation sont ajoutés au fil de leur avancement.
 
