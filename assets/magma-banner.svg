@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title description">
-<title id="title">Magma — Build. Automate. Create.</title><desc id="description">A dark violet and pink developer portfolio banner with an abstract orbital motif.</desc>
+<title id="title">Magma: Build. Automate. Create.</title><desc id="description">A minimal dark violet and pink developer portfolio banner.</desc>
 <defs>
  <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0B1020"/><stop offset=".58" stop-color="#18132D"/><stop offset="1" stop-color="#290E28"/></linearGradient>
  <linearGradient id="accent" x1="0" x2="1"><stop stop-color="#845EF7"/><stop offset=".54" stop-color="#EC4899"/><stop offset="1" stop-color="#FB923C"/></linearGradient>
@@ -17,14 +17,6 @@
  <text x="60" y="181" fill="#F9FAFB" font-size="107" font-weight="800" letter-spacing="-6">MAGMA<tspan fill="url(#accent)">.</tspan></text>
  <text x="70" y="226" fill="#E9D5FF" font-size="24" font-weight="600" letter-spacing="5">BUILD. AUTOMATE. CREATE.</text>
  <text x="71" y="274" fill="#A5B4FC" font-size="17" letter-spacing="1.6">FULL-STACK DEVELOPMENT  /  INFRASTRUCTURE  /  CREATIVE TOOLS</text>
-</g>
-<g transform="translate(985 180)">
- <circle r="124" stroke="#A78BFA" stroke-opacity=".27" stroke-width="2" fill="none"/>
- <circle r="95" stroke="#F472B6" stroke-opacity=".34" stroke-width="1.5" stroke-dasharray="4 10" fill="none"/>
- <ellipse rx="146" ry="49" transform="rotate(-35)" stroke="url(#accent)" stroke-width="2.5" fill="none"/>
- <ellipse rx="146" ry="49" transform="rotate(35)" stroke="#A78BFA" stroke-width="1.5" stroke-opacity=".6" fill="none"/>
- <path d="M-55 44L-55-39L0 3L55-39L55 44M-31 16L0 45L31 16" stroke="url(#accent)" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
- <circle cx="120" cy="-84" r="6" fill="#FB923C"/><circle cx="-113" cy="81" r="5" fill="#EC4899"/>
 </g>
 <rect x="66" y="306" width="180" height="5" rx="2.5" fill="url(#accent)"/>
 </svg>
