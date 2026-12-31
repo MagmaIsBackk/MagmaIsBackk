@@ -88,6 +88,18 @@ Un projet étudiant réalisé à l'ESGI pour gérer un réseau fictif de food tr
 
 [![Découvrir Driv'n Cook](https://img.shields.io/badge/VOIR%20LE%20PROJET-F97316?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MagmaIsBackk/ESGI-Drivencook)
 
+### [EcoDeli](https://github.com/MagmaIsBackk/ESGI-Ecodeli)
+
+Un projet étudiant réalisé en groupe à l'ESGI autour de la livraison collaborative de colis et de services. Espaces clients, livreurs, prestataires et administration, avec paiement et suivi des livraisons. Laravel, PHP, React et Tailwind CSS.
+
+[![Découvrir EcoDeli](https://img.shields.io/badge/VOIR%20LE%20PROJET-059669?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MagmaIsBackk/ESGI-Ecodeli)
+
+### [Gravebound](https://github.com/MagmaIsBackk/ESGI-Gravebound)
+
+Un jeu de survie en 2D développé en groupe à l'ESGI, en C avec SDL2. Explore une carte générée de manière procédurale le jour et survis aux vagues de zombies la nuit.
+
+[![Découvrir Gravebound](https://img.shields.io/badge/VOIR%20LE%20PROJET-475569?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MagmaIsBackk/ESGI-Gravebound)
+
 > D'autres projets sont en cours de développement. Les dépôts publics et leur documentation sont ajoutés au fil de leur avancement.
 
 ## 🧭 Ma façon de travailler
